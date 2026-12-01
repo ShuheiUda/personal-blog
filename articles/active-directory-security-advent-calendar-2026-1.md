@@ -82,7 +82,7 @@ AD はドメイン内のすべてのユーザーやコンピューターの認�
 
 ### 1-1. Windows Server 2016 の ESU
 
-Windows Server 2016 の ESU は、Azure Arc 経由で以下のような流れで設定を行い、月額課金で購入・適用できることになっています。(SA や SPLA であることが要件になっていたりもするので、詳細はドキュメントをご確認ください。)
+Windows Server 2016 の ESU は、Azure Arc 経由で以下のような流れで設定を行い、月額課金で購入・適用できることになっています。(SA や SPLA であることが要件になっていたりもするようなので、詳細はドキュメントをご確認ください。)
 
 - Azure サブスクリプションを用意
 - オンプレミス等 Azure 外の Windows Server に Azure Connected Machine エージェントをインストールして、Azure 環境へ接続
