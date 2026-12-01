@@ -26,7 +26,7 @@ https://qiita.com/advent-calendar/2025/active-directory-security
 
 一方で、2026 年は秋頃から連日のように大規模な情報漏洩やセキュリティ インシデントのニュースが続いていて、インフラ管理者の皆さんも対応に追われているのではないでしょうか。昨今では [ARTEX](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) に代表される AI を活用した攻撃に伴い、インターネットに面した機器が狙われることも増えてきています。そのため、外部公開されている資産の棚卸しやセキュリティ対策 (EASM や WAF の導入など) にフォーカスされている方も多いかもしれませんが、インフラ好きなセキュリティ屋さんとしては初期侵入後の被害拡大を防ぐためにも引き続き AD や Entra 等のセキュリティ対策も忘れずに検討・実施をいただきたいなと思う今日この頃です。
 
-ということで前置きはこのくらいにして、初日の今日は **古い OS のまま放置されている AD** が残っていないか確認して、きちんとアップデートしませんか？という軽めのトピックからアドベント カレンダーを始めていければと思います
+ということで前置きはこのくらいにして、初日の今日は **古い OS のまま放置されている AD** が残っていないか確認して、きちんとアップデートしませんか？という軽めのトピックからアドベント カレンダーを始めていければと思います。
 
 ## 皆さんの AD、いつから使っていますか？
 
@@ -44,7 +44,7 @@ AD は一度構築してしまえば大きなトラブルもなく動き続け�
 
 といった状況は、今も少なからず残っているのではないでしょうか。(セキュリティ対策に力を入れている会社さんではほぼ見かけませんが、それでもお仕事柄 2008 / 2012 系を見聞きする機会がチラホラあります…。)
 
-以下に改めて AD が動作する  OS とサポート期限をまとめますが、一般的な Windows Server に加えて、一時期中小企業向けにリリースされていた比較的安価な Small Business Server (SBS) や Essentials エディションなどが中小企業や小規模な拠点内で DC として使われていることがありうるので要注意です。
+以下に改めて AD が動作する OS とサポート期限をまとめますが、一般的な Windows Server に加えて、一時期中小企業向けにリリースされていた比較的安価な Small Business Server (SBS) や Essentials エディションなどが中小企業や小規模な拠点内で DC として使われていることがありうるので要注意です。
 
 | OS / 参考リンク | 延長サポート終了日 | 備考 |
 |---|---|---|
@@ -82,7 +82,7 @@ AD はドメイン内のすべてのユーザーやコンピューターの認�
 
 ### 1-1. Windows Server 2016 の ESU
 
-Windows Server 2016 の ESU は、Azure Arc 経由で以下のような流れで設定を行い、月額課金で購入・適用できる予定です。
+Windows Server 2016 の ESU は、Azure Arc 経由で以下のような流れで設定を行い、月額課金で購入・適用できることになっています。(SA や SPLA であることが要件になっていたりもするので、詳細はドキュメントをご確認ください。)
 
 - Azure サブスクリプションを用意
 - オンプレミス等 Azure 外の Windows Server に Azure Connected Machine エージェントをインストールして、Azure 環境へ接続
@@ -90,7 +90,7 @@ Windows Server 2016 の ESU は、Azure Arc 経由で以下のような流れで
 
 [![Windows Server 2016 の ESU ライセンス設定画面](/images/active-directory-security-advent-calendar-2026-1/1.png)](/images/active-directory-security-advent-calendar-2026-1/1.png)
 
-参考:[Extended Security Updates の提供を準備する (Windows Server 2016)](https://learn.microsoft.com/ja-jp/azure/azure-arc/servers/prepare-extended-security-updates?tabs=windows-server-2016)
+参考: [Extended Security Updates の提供を準備する (Windows Server 2016)](https://learn.microsoft.com/ja-jp/azure/azure-arc/servers/prepare-extended-security-updates?tabs=windows-server-2016)
 
 ただし、ESU はあくまでも**移行までの時間を稼ぐための一時的な措置**です。ESU を購入して安心するのではなく、その間に予算や工数を確保して、確実に移行を進めましょう。
 
