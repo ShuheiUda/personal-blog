@@ -1,5 +1,5 @@
 ---
-title: "古いまま放置されている Active Directory 環境を見直そう"
+title: "古い OS のまま放置されている Active Directory 環境を見直そう"
 emoji: "🛡️"
 type: "tech"
 topics:
