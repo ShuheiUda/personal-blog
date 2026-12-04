@@ -129,6 +129,14 @@ DC のほか ADFS や ADCS、Entra Connect のサーバーに対してセンサ�
 >
 > 参考: [新機能 | Microsoft Defender for Identity - 既存顧客向けの自動センサーv3.xアクティベーションとWindows監査](https://learn.microsoft.com/ja-jp/defender-for-identity/whats-new#automatic-sensor-v3x-activation-and-windows-auditing-for-existing-customers)
 
+## (追記) 古い Windows Server から移行、アップグレードする際の考慮事項
+
+DC を古い Windows Server から移行したり、アップグレードするにあたっては、様々考慮が必要な点があります。そうした考慮事項については、マイクロソフトのサポート チームのブログで詳しく紹介されていますので、以下の情報もぜひ併せてご参照いただけたらと思います。
+
+- [Windows Server 2012 、 2012 R2 からの移行、アップグレードにあたって考慮事項等まとめ](https://jpwinsup.github.io/blog/2023/04/27/ActiveDirectory/PromotionAndDemotion/2012-migration-summary/)
+- [Windows Server 2016 からの Active Directory 移行、アップグレードにあたっての考慮事項](https://jpwinsup.github.io/blog/2026/08/05/ActiveDirectory/PromotionAndDemotion/windows-server-2016-ad-migration-considerations/)
+
+
 ---
 
 ということで、Active Directory Security Advent Calendar 2026 - Day 1 は以上です。
