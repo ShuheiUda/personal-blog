@@ -33,13 +33,13 @@ Defender EASM の機能をざっくり紹介すると、以下のようなこと
 
 以下が検出後の一例ですが、[攻撃面のサマリー] ダッシュボードでは、ドメインやホストなどの計 76 件の資産を検出してくれた上で、Defender EASM で検出できる範囲の脆弱性は見つかっていないということがわかります。(先日ちょうど一通り対応しちゃったところで、何も検出していない面白みのない感じですみません…ｗ)
 
-[![攻撃面の分析情報と資産の構成。資産は合計 76 件、各優先度の監視は 0 件](/images/defender-easm-overview/1.png)](/images/defender-easm-overview/1.png)
+![攻撃面の分析情報と資産の構成。資産は合計 76 件、各優先度の監視は 0 件](/images/defender-easm-overview/1.png)
 
 ちなみに上記の画面に CVE の番号などが表示されていますが、いずれも 0 件という表示なので実際はこれらの脆弱性は検出されてはいませんので安心してください。(何か検出された際には、おそらく件数の多いものから順に表示されたはず。) また、指摘がないことが安全を保証するわけではなく、指摘がある場合も実際のバージョンや設定、対策状況を確認して、対応の要否を判断する必要があります。
 
 さらに、[全 xxx 件の分析情報] というリンクを開くと、Defender EASM がどのような脆弱性をチェックしてくれているかが確認できます。最近話題になった NemesIIS (CVE-2026-142748) の脆弱性についても検出項目が存在していて、該当する資産があった場合には右側に対象の資産が一覧で表示されます。うちの環境では、インターネットに面する公開サーバーで該当するものはなかったということで一安心です。(内部向けのサーバーたちは EASM では検出できないので、別途確認が必要ですが。)
 
-[![NemesIIS (CVE-2026-142748) の分析情報と該当資産の一覧](/images/defender-easm-overview/2.png)](/images/defender-easm-overview/2.png)
+![NemesIIS (CVE-2026-142748) の分析情報と該当資産の一覧](/images/defender-easm-overview/2.png)
 
 参考: [Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/)
 
@@ -62,7 +62,7 @@ Defender EASM では「シード」と呼ばれる自組織に属する資産の
 
 (とはいえ、抜け漏れなく検出させるためには、きちんと資産情報のインベントリ管理が出来ているに越したことはないですし、我が家 ([某コンテナ データセンター](https://thinkit.co.jp/article/13243)) では、多数のドメインや IP Prefix、AS 番号を所有しているので、それら一通りを登録しています。)
 
-[![Defender EASM に登録したシードの一覧 (組織名などをマスク)](/images/defender-easm-overview/3.png =540x)](/images/defender-easm-overview/3.png)
+![Defender EASM に登録したシードの一覧 (組織名などをマスク)](/images/defender-easm-overview/3.png =540x)
 
 
 検出された資産には、以下のいずれかの状態がセットされます。
@@ -89,13 +89,13 @@ Defender EASM では「シード」と呼ばれる自組織に属する資産の
 
 Azure Portal で「EASM」等と検索し、任意の Azure サブスクリプションとリソース グループ、リージョンを指定してリソースを作成します。
 
-[![Microsoft Defender EASM リソースの作成画面](/images/defender-easm-overview/4.png =763x)](/images/defender-easm-overview/4.png)
+![Microsoft Defender EASM リソースの作成画面](/images/defender-easm-overview/4.png =763x)
 
 ### 事前構築済みの攻撃面を利用する
 
 作成されたリソースを開くと、[概要] のページが表示されます。ここに自組織の名前を入力して検索すると、Microsoft 側で事前に定義済の情報 (検出グループ) が利用できる場合があります。もし見つかった場合は、対象の組織を選択して [攻撃面の検出の開始] を押すだけで (ドメイン名や IP アドレスなどのシード情報を設定せずとも) 検出が走り始めます。
 
-[![概要画面で Contoso を検索した結果とカスタム攻撃面の作成](/images/defender-easm-overview/5.png =327x)](/images/defender-easm-overview/5.png)
+![概要画面で Contoso を検索した結果とカスタム攻撃面の作成](/images/defender-easm-overview/5.png =327x)
 
 ### 自分で検出グループを作成する
 
@@ -106,19 +106,19 @@ Azure Portal で「EASM」等と検索し、任意の Azure サブスクリプ�
 (といっても、毎週 or なししか選べないですが…)
 3. [シード] の画面に進み、検出対象とするドメイン名や IP ブロックなど、自組織の資産として把握している情報を登録します。(**"External"** Attack Serface Management 製品なので、当然ですがプライベート IP アドレスは指定できません。)
 4. 必要に応じて除外したいホスト名なども指定し、[レビュー + 作成] に進みます。
-   [![検出グループのレビューと作成画面](/images/defender-easm-overview/6.png)](/images/defender-easm-overview/6.png)
+   ![検出グループのレビューと作成画面](/images/defender-easm-overview/6.png)
 5. グループ情報とシード、除外の内容を確認して、[作成 & 実行] します。
 6. 検出中は [検出] から作成したグループを開き、実行履歴で進行状況を確認できます。
 
-   [![検出グループの実行履歴で処理中の状態を確認](/images/defender-easm-overview/7.png)](/images/defender-easm-overview/7.png)
+   ![検出グループの実行履歴で処理中の状態を確認](/images/defender-easm-overview/7.png)
 
 検出された資産は [インベントリ] に順次追加されていくので、前述の「調査が必要」や「候補」を中心に、自組織の資産かどうかを確認します。フィルター機能を使うことで、検出された資産のうち「調査が必要」などの条件に合致するものだけを抽出し、効率的に確認が可能です。
 
-[![インベントリに追加された資産を「承認済み」で絞り込んだ一覧](/images/defender-easm-overview/8.png)](/images/defender-easm-overview/8.png)
+![インベントリに追加された資産を「承認済み」で絞り込んだ一覧](/images/defender-easm-overview/8.png)
 
 確認結果に応じて状態を変更する場合は、対象の資産を選択して、[資産の変更] から、[状態] を変更して [更新] します。
 
-[![資産の変更画面で状態・ラベル・外部 ID を設定](/images/defender-easm-overview/9.png)](/images/defender-easm-overview/9.png)
+![資産の変更画面で状態・ラベル・外部 ID を設定](/images/defender-easm-overview/9.png)
 
 各資産にはラベルを貼ったり外部 ID を記入する等も可能ですので、担当部署やコスト センターに紐付けるなど、仕分けに活用してみてください。
 
@@ -157,9 +157,9 @@ Azure Portal で「EASM」等と検索し、任意の Azure サブスクリプ�
 
 ということで、ポリシー エンジンの機能を使って、資産の仕分作業を自動化してあげましょう。クエリ (インベントリのフィルター条件) に合致した資産に対して、ラベルを追加・削除したり、状態を変更するといったことが可能ですので、導入後の運用フェーズに入ってからでも良いので少しずつポリシーを作りこんでいくと運用コストが下げられるかと思います。
 
-[![保存済みクエリに合致する資産を「監視のみ」に変更するポリシーの作成画面](/images/defender-easm-overview/10.png)](/images/defender-easm-overview/10.png)
+![保存済みクエリに合致する資産を「監視のみ」に変更するポリシーの作成画面](/images/defender-easm-overview/10.png)
 
-[![管理対象外の資産を抽出する保存済みクエリの作成画面](/images/defender-easm-overview/11.png)](/images/defender-easm-overview/11.png)
+![管理対象外の資産を抽出する保存済みクエリの作成画面](/images/defender-easm-overview/11.png)
 *ホスト名に "test" を含んだり、指定した IP アドレスの資産を「監視のみ」状態に変更する例*
 
 参考: [ポリシー エンジンの自動化を使用してポリシーを作成および管理する](https://learn.microsoft.com/ja-jp/azure/external-attack-surface-management/policy-engine)

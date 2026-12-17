@@ -88,7 +88,7 @@ Windows Server 2016 の ESU は、Azure Arc 経由で以下のような流れで
 - オンプレミス等 Azure 外の Windows Server に Azure Connected Machine エージェントをインストールして、Azure 環境へ接続
 - Azure Arc の ESU のメニューからコア数などを指定して ESU ライセンスのリソースを作成し、Arc 対応サーバーと紐付けて有効化
 
-[![Windows Server 2016 の ESU ライセンス設定画面](/images/active-directory-security-advent-calendar-2026-1/1.png)](/images/active-directory-security-advent-calendar-2026-1/1.png)
+![Windows Server 2016 の ESU ライセンス設定画面](/images/active-directory-security-advent-calendar-2026-1/1.png)
 
 参考: [Extended Security Updates の提供を準備する (Windows Server 2016)](https://learn.microsoft.com/ja-jp/azure/azure-arc/servers/prepare-extended-security-updates?tabs=windows-server-2016)
 
@@ -98,7 +98,7 @@ Windows Server 2016 の ESU は、Azure Arc 経由で以下のような流れで
 
 ESU での延命に加えて、新しい OS への切り替えにあたっては、Azure Arc 経由の Windows Server 2025 Pay-as-you-go ライセンスも選択肢になります。永続ライセンスを購入する代わりに、コア数に応じて使った分だけを毎月 Azure の課金として支払う形で OS のライセンスにかかる初期投資を押さえつつ新しい DC を立てられるので、予算の都合でリプレースが先送りになっている場合には検討してみてください。(ただし、コア数が多い環境だと割高になるので、永続ライセンスの方が適する場合も多いです。あくまでもコア数の少ない小規模環境や、短期間しか運用しない場合の選択肢かなと思います。)
 
-[![Windows Server 2025 のライセンス選択画面](/images/active-directory-security-advent-calendar-2026-1/2.png)](/images/active-directory-security-advent-calendar-2026-1/2.png)
+![Windows Server 2025 のライセンス選択画面](/images/active-directory-security-advent-calendar-2026-1/2.png)
 
 参考: [Azure Arc を使用して Windows Server の従量課金制を構成する](https://learn.microsoft.com/ja-jp/windows-server/get-started/windows-server-pay-as-you-go)
 
