@@ -8,7 +8,7 @@ topics:
   - "microsoft"
   - "defender"
   - "easm"
-published: false
+published: true
 publication_name: "microsoft"
 ---
 
@@ -19,7 +19,7 @@ Internet Facing な資産の棚卸にあたっては、EASM (External Attack Sur
 
 ### Defender EASM とは
 
-Defender EASM は、2021 年に Microsoft が買収した RiskIQ の Attack Surface Management 製品をベースにしたサービスです。RiskIQ はもともとインターネット全体の IP / DNS / Whois / SSL 証明書等といった膨大なデータを長年にわたって蓄積してきた会社で、ネットワーク業界やセキュリティ業界に長くいる方にとっては、未だに RiskIQ の名前の方がしっくりくる方も多いかと思います。(RiskIQ の買収は個人的にも非常に印象的で、Microsoft がセキュリティに本腰を入れてきた事を強く印象づけるものでした。)
+Defender EASM は、2021 年に Microsoft が買収した RiskIQ の Attack Surface Management 製品をベースにしたサービスです。RiskIQ はもともとインターネット全体の IP / DNS / Whois / SSL 証明書等といった膨大なデータを長年にわたって蓄積してきた会社で、ネットワーク業界やセキュリティ業界に長くいる方にとっては、未だに RiskIQ の名前の方がしっくりくる方も多いかと思います。
 
 参考: [Microsoft acquired RiskIQ to strengthen cybersecurity of digital transformation and hybrid work](https://www.microsoft.com/en-us/security/blog/2021/07/12/microsoft-to-acquire-riskiq-to-strengthen-cybersecurity-of-digital-transformation-and-hybrid-work/)
 
